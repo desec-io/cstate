@@ -1,6 +1,8 @@
 ---
 title: "Maintenance on November 28, 2026, 03:30 UTC"
 date: 2026-11-28 03:30:00
+resolved: true
+resolvedWhen: 2026-11-28 03:46:00
 section: issue
 informational: true
 ---
